@@ -1,0 +1,33 @@
+:root { 
+    color-scheme: light; 
+}
+
+body { 
+    margin: 24px; 
+    font-family: system-ui, Arial, sans-serif; 
+}
+
+input, button, select { 
+    padding: 8px 10px; 
+    margin: 6px 0; 
+}
+
+table { 
+    border-collapse: collapse; 
+    width: 100%; 
+    margin-top: 12px; 
+}
+
+th, td { 
+    border: 1px solid #ddd; 
+    padding: 8px; 
+}
+
+a { 
+    color: #2563eb; 
+    text-decoration: none; 
+}
+
+a:hover { 
+    text-decoration: underline; 
+}
