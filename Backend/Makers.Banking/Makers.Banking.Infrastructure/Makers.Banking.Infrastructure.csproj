@@ -6,4 +6,9 @@
     <Nullable>enable</Nullable>
   </PropertyGroup>
 
+  <ItemGroup>
+    <ProjectReference Include="..\Makers.Banking.Application\Makers.Banking.Application.csproj" />
+    <ProjectReference Include="..\Makers.Banking.Domain\Makers.Banking.Domain.csproj" />
+  </ItemGroup>
+
 </Project>

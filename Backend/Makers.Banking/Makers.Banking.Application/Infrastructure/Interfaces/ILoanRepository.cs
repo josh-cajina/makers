@@ -9,6 +9,6 @@ namespace Makers.Banking.Application.Infrastructure.Interfaces
         Task<IEnumerable<Loan>> GetByUserAsync(Guid userId);
         Task<IEnumerable<Loan>> GetAllAsync();
         Task AddAsync(Loan loan);
-        Task UpdateStatusAsync(Guid loanId, LoanStatus newStatus);
+        Task<bool> UpdateStatusAsync(Guid loanId, LoanStatus newStatus);
     }
 }

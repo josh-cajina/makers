@@ -9,6 +9,6 @@ namespace Makers.Banking.Domain.Entities
         public int TermMonths { get; set; }
         public LoanStatus Status { get; set; } = LoanStatus.Pending;
         public Guid UserId { get; set; }
-        public User? User { get; set; }
+        public User User { get; set; } = null!;
     }
 }
